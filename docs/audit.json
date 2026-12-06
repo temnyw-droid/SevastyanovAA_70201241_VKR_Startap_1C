@@ -1,0 +1,288 @@
+{
+  "configuration_name": "СевастьяновАА_70201241_ВКРкакСтартап",
+  "source_root": "VKR_Startap/src",
+  "git_commits_at_audit": 16,
+  "object_counts": {
+    "catalogs": 16,
+    "documents": 11,
+    "constants": 3,
+    "enums": 4,
+    "common_modules": 2,
+    "data_processors": 2,
+    "reports": 6,
+    "subsystems": 5,
+    "accumulation_registers": 3,
+    "information_registers": 2,
+    "roles": 5,
+    "business_processes": 1,
+    "tasks": 1
+  },
+  "objects": {
+    "catalogs": [
+      "Аудитории",
+      "ВидыМероприятий",
+      "ИсточникиФинансирования",
+      "КритерииОценки",
+      "НаборыПроектов",
+      "НаправленияПодготовки",
+      "ПартнерыПроектов",
+      "Подразделения",
+      "ПоказателиЭффективности",
+      "Пользователи",
+      "Проекты",
+      "Сотрудники",
+      "Студенты",
+      "УчебныеГруппы",
+      "ШаблоныДокументов",
+      "ЭтапыПроекта"
+    ],
+    "documents": [
+      "ДопускКЗащите",
+      "ЗащитаПроекта",
+      "ЗаявкаНаИзменениеПроекта",
+      "ЗаявкаНаУчастие",
+      "НазначениеКуратора",
+      "ОтчетПоЭтапу",
+      "ОценкаЭтапа",
+      "ПланРазвитияПроекта",
+      "ПроектноеМероприятие",
+      "РегистрацияПроекта",
+      "ЭкспертизаЗаявки"
+    ],
+    "constants": [
+      "Организация",
+      "ПроходнойБаллДопуска",
+      "ТекущийНабор"
+    ],
+    "enums": [
+      "РезультатыЭкспертизы",
+      "РолиУчастниковКоманды",
+      "СтатусыПроекта",
+      "ТипыМероприятий"
+    ],
+    "common_modules": [
+      "ПроведениеДокументов",
+      "ПроектныйУчет"
+    ],
+    "data_processors": [
+      "ЗагрузкаСтудентовИзExcel",
+      "РабочийСтолКуратора"
+    ],
+    "reports": [
+      "ДинамикаВыполненияЭтапов",
+      "ЗагрузкаКураторов",
+      "ПосещаемостьМероприятий",
+      "РейтингПроектовНабора",
+      "СводнаяВедомостьПроектов",
+      "ФинансированиеПоНаправлениям"
+    ],
+    "subsystems": [
+      "Администрирование",
+      "ОтчетностьИАналитика",
+      "ПроектныйОфис",
+      "СопровождениеПроектов",
+      "ЭкспертизаИОценка"
+    ],
+    "accumulation_registers": [
+      "БаллыПроектов",
+      "УчастиеВМероприятиях",
+      "ФинансированиеПроектов"
+    ],
+    "information_registers": [
+      "КураторыПроектов",
+      "СтатусыПроектов"
+    ],
+    "roles": [
+      "АдминистраторСистемы",
+      "Куратор",
+      "СотрудникПроектногоОфиса",
+      "Студент",
+      "Эксперт"
+    ],
+    "business_processes": [
+      "ЖизненныйЦиклПроекта"
+    ],
+    "tasks": [
+      "ЗадачаИсполнителю"
+    ]
+  },
+  "hierarchical_catalogs": [
+    "КритерииОценки",
+    "Подразделения",
+    "Проекты",
+    "Сотрудники",
+    "Студенты",
+    "ЭтапыПроекта"
+  ],
+  "hierarchical_catalog_count": 6,
+  "documents": [
+    {
+      "name": "ДопускКЗащите",
+      "object_module": true,
+      "posting": "not_specified"
+    },
+    {
+      "name": "ЗащитаПроекта",
+      "object_module": true,
+      "posting": "Allow"
+    },
+    {
+      "name": "ЗаявкаНаИзменениеПроекта",
+      "object_module": true,
+      "posting": "not_specified"
+    },
+    {
+      "name": "ЗаявкаНаУчастие",
+      "object_module": false,
+      "posting": "not_specified"
+    },
+    {
+      "name": "НазначениеКуратора",
+      "object_module": true,
+      "posting": "not_specified"
+    },
+    {
+      "name": "ОтчетПоЭтапу",
+      "object_module": true,
+      "posting": "not_specified"
+    },
+    {
+      "name": "ОценкаЭтапа",
+      "object_module": true,
+      "posting": "not_specified"
+    },
+    {
+      "name": "ПланРазвитияПроекта",
+      "object_module": false,
+      "posting": "not_specified"
+    },
+    {
+      "name": "ПроектноеМероприятие",
+      "object_module": true,
+      "posting": "not_specified"
+    },
+    {
+      "name": "РегистрацияПроекта",
+      "object_module": true,
+      "posting": "not_specified"
+    },
+    {
+      "name": "ЭкспертизаЗаявки",
+      "object_module": true,
+      "posting": "not_specified"
+    }
+  ],
+  "data_processors": [
+    {
+      "name": "ЗагрузкаСтудентовИзExcel",
+      "bsl_files": [],
+      "form_files": []
+    },
+    {
+      "name": "РабочийСтолКуратора",
+      "bsl_files": [],
+      "form_files": []
+    }
+  ],
+  "reports": [
+    {
+      "name": "ДинамикаВыполненияЭтапов",
+      "source_objects": [
+        "РегистрНакопления.БаллыПроектов"
+      ],
+      "source_object_count": 1,
+      "complex_by_three_sources": false,
+      "query_count": 1,
+      "bsl_files": [],
+      "mxl_templates": [],
+      "custom_print_evidence": false
+    },
+    {
+      "name": "ЗагрузкаКураторов",
+      "source_objects": [
+        "РегистрСведений.КураторыПроектов"
+      ],
+      "source_object_count": 1,
+      "complex_by_three_sources": false,
+      "query_count": 1,
+      "bsl_files": [],
+      "mxl_templates": [],
+      "custom_print_evidence": false
+    },
+    {
+      "name": "ПосещаемостьМероприятий",
+      "source_objects": [
+        "РегистрНакопления.УчастиеВМероприятиях"
+      ],
+      "source_object_count": 1,
+      "complex_by_three_sources": false,
+      "query_count": 1,
+      "bsl_files": [],
+      "mxl_templates": [],
+      "custom_print_evidence": false
+    },
+    {
+      "name": "РейтингПроектовНабора",
+      "source_objects": [
+        "РегистрНакопления.БаллыПроектов"
+      ],
+      "source_object_count": 1,
+      "complex_by_three_sources": false,
+      "query_count": 1,
+      "bsl_files": [],
+      "mxl_templates": [],
+      "custom_print_evidence": false
+    },
+    {
+      "name": "СводнаяВедомостьПроектов",
+      "source_objects": [
+        "РегистрНакопления.БаллыПроектов",
+        "РегистрСведений.КураторыПроектов",
+        "РегистрСведений.СтатусыПроектов",
+        "Справочник.Проекты"
+      ],
+      "source_object_count": 4,
+      "complex_by_three_sources": true,
+      "query_count": 1,
+      "bsl_files": [],
+      "mxl_templates": [],
+      "custom_print_evidence": false
+    },
+    {
+      "name": "ФинансированиеПоНаправлениям",
+      "source_objects": [
+        "РегистрНакопления.ФинансированиеПроектов"
+      ],
+      "source_object_count": 1,
+      "complex_by_three_sources": false,
+      "query_count": 1,
+      "bsl_files": [],
+      "mxl_templates": [],
+      "custom_print_evidence": false
+    }
+  ],
+  "complex_report_count": 1,
+  "roles": [
+    {
+      "name": "АдминистраторСистемы",
+      "rights_file": true
+    },
+    {
+      "name": "Куратор",
+      "rights_file": true
+    },
+    {
+      "name": "СотрудникПроектногоОфиса",
+      "rights_file": true
+    },
+    {
+      "name": "Студент",
+      "rights_file": true
+    },
+    {
+      "name": "Эксперт",
+      "rights_file": true
+    }
+  ],
+  "test_data_note": "Количество записей проверяется в восстановленной базе DT; по исходникам EDT оно не определяется."
+}
