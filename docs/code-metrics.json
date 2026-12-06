@@ -1,0 +1,141 @@
+{
+  "source_root": "VKR_Startap/src",
+  "minimum_logical_lines": 500,
+  "totals": {
+    "physical": 543,
+    "blank": 126,
+    "comment": 107,
+    "directive": 54,
+    "control": 0,
+    "logical": 256,
+    "meets_500": false
+  },
+  "files": [
+    {
+      "physical": 0,
+      "blank": 0,
+      "comment": 0,
+      "directive": 0,
+      "control": 0,
+      "logical": 0,
+      "file": "VKR_Startap/src/BusinessProcesses/ЖизненныйЦиклПроекта/ManagerModule.bsl"
+    },
+    {
+      "physical": 33,
+      "blank": 9,
+      "comment": 2,
+      "directive": 5,
+      "control": 0,
+      "logical": 17,
+      "file": "VKR_Startap/src/BusinessProcesses/ЖизненныйЦиклПроекта/ObjectModule.bsl"
+    },
+    {
+      "physical": 107,
+      "blank": 16,
+      "comment": 44,
+      "directive": 2,
+      "control": 0,
+      "logical": 45,
+      "file": "VKR_Startap/src/CommonModules/ПроведениеДокументов/Module.bsl"
+    },
+    {
+      "physical": 168,
+      "blank": 29,
+      "comment": 53,
+      "directive": 2,
+      "control": 0,
+      "logical": 84,
+      "file": "VKR_Startap/src/CommonModules/ПроектныйУчет/Module.bsl"
+    },
+    {
+      "physical": 26,
+      "blank": 7,
+      "comment": 1,
+      "directive": 5,
+      "control": 0,
+      "logical": 13,
+      "file": "VKR_Startap/src/Documents/ДопускКЗащите/ObjectModule.bsl"
+    },
+    {
+      "physical": 43,
+      "blank": 12,
+      "comment": 2,
+      "directive": 5,
+      "control": 0,
+      "logical": 24,
+      "file": "VKR_Startap/src/Documents/ЗащитаПроекта/ObjectModule.bsl"
+    },
+    {
+      "physical": 19,
+      "blank": 6,
+      "comment": 1,
+      "directive": 5,
+      "control": 0,
+      "logical": 7,
+      "file": "VKR_Startap/src/Documents/ЗаявкаНаИзменениеПроекта/ObjectModule.bsl"
+    },
+    {
+      "physical": 16,
+      "blank": 6,
+      "comment": 0,
+      "directive": 5,
+      "control": 0,
+      "logical": 5,
+      "file": "VKR_Startap/src/Documents/НазначениеКуратора/ObjectModule.bsl"
+    },
+    {
+      "physical": 19,
+      "blank": 6,
+      "comment": 1,
+      "directive": 5,
+      "control": 0,
+      "logical": 7,
+      "file": "VKR_Startap/src/Documents/ОтчетПоЭтапу/ObjectModule.bsl"
+    },
+    {
+      "physical": 28,
+      "blank": 10,
+      "comment": 0,
+      "directive": 5,
+      "control": 0,
+      "logical": 13,
+      "file": "VKR_Startap/src/Documents/ОценкаЭтапа/ObjectModule.bsl"
+    },
+    {
+      "physical": 17,
+      "blank": 6,
+      "comment": 0,
+      "directive": 5,
+      "control": 0,
+      "logical": 6,
+      "file": "VKR_Startap/src/Documents/ПроектноеМероприятие/ObjectModule.bsl"
+    },
+    {
+      "physical": 30,
+      "blank": 8,
+      "comment": 1,
+      "directive": 5,
+      "control": 0,
+      "logical": 16,
+      "file": "VKR_Startap/src/Documents/РегистрацияПроекта/ObjectModule.bsl"
+    },
+    {
+      "physical": 37,
+      "blank": 11,
+      "comment": 2,
+      "directive": 5,
+      "control": 0,
+      "logical": 19,
+      "file": "VKR_Startap/src/Documents/ЭкспертизаЗаявки/ObjectModule.bsl"
+    }
+  ],
+  "excluded_files": [],
+  "method": {
+    "blank": "Строка без символов после удаления пробельных символов.",
+    "comment": "Строка, первые непробельные символы которой — //.",
+    "directive": "Строка, первый непробельный символ которой — #.",
+    "control": "Строка, содержащая только символы ; { } ( ) [ ] и пробелы.",
+    "logical": "Все остальные строки, включая объявления, ветвления, запросы и концы блоков.",
+    "generated": "Автоматически созданные файлы исключаются только после ручной проверки и явного перечисления в tools/code-count-exclusions.txt."
+  }
+}

@@ -11,3 +11,7 @@ Thumbs.db
 # Временные файлы EDT
 .metadata/
 bin/
+
+# Временные файлы вспомогательных проверок Python
+__pycache__/
+*.pyc
