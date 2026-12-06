@@ -10,12 +10,12 @@ python3 tools/count_bsl.py --json docs/code-metrics.json --markdown docs/code-me
 
 | Показатель | Строк |
 |---|---:|
-| Физические строки | 543 |
-| Пустые | 126 |
+| Физические строки | 587 |
+| Пустые | 136 |
 | Комментарии | 107 |
 | Директивы препроцессора | 54 |
 | Только управляющие символы | 0 |
-| **Логические строки** | **256** |
+| **Логические строки** | **290** |
 
 Минимум по заданию: 500.
 Требование выполнено: нет.
@@ -38,7 +38,7 @@ python3 tools/count_bsl.py --json docs/code-metrics.json --markdown docs/code-me
 | `VKR_Startap/src/BusinessProcesses/ЖизненныйЦиклПроекта/ManagerModule.bsl` | 0 | 0 | 0 | 0 | 0 | 0 |
 | `VKR_Startap/src/BusinessProcesses/ЖизненныйЦиклПроекта/ObjectModule.bsl` | 33 | 9 | 2 | 5 | 0 | 17 |
 | `VKR_Startap/src/CommonModules/ПроведениеДокументов/Module.bsl` | 107 | 16 | 44 | 2 | 0 | 45 |
-| `VKR_Startap/src/CommonModules/ПроектныйУчет/Module.bsl` | 168 | 29 | 53 | 2 | 0 | 84 |
+| `VKR_Startap/src/CommonModules/ПроектныйУчет/Module.bsl` | 212 | 39 | 53 | 2 | 0 | 118 |
 | `VKR_Startap/src/Documents/ДопускКЗащите/ObjectModule.bsl` | 26 | 7 | 1 | 5 | 0 | 13 |
 | `VKR_Startap/src/Documents/ЗащитаПроекта/ObjectModule.bsl` | 43 | 12 | 2 | 5 | 0 | 24 |
 | `VKR_Startap/src/Documents/ЗаявкаНаИзменениеПроекта/ObjectModule.bsl` | 19 | 6 | 1 | 5 | 0 | 7 |

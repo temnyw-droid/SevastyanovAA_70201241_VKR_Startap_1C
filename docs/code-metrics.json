@@ -2,12 +2,12 @@
   "source_root": "VKR_Startap/src",
   "minimum_logical_lines": 500,
   "totals": {
-    "physical": 543,
-    "blank": 126,
+    "physical": 587,
+    "blank": 136,
     "comment": 107,
     "directive": 54,
     "control": 0,
-    "logical": 256,
+    "logical": 290,
     "meets_500": false
   },
   "files": [
@@ -39,12 +39,12 @@
       "file": "VKR_Startap/src/CommonModules/ПроведениеДокументов/Module.bsl"
     },
     {
-      "physical": 168,
-      "blank": 29,
+      "physical": 212,
+      "blank": 39,
       "comment": 53,
       "directive": 2,
       "control": 0,
-      "logical": 84,
+      "logical": 118,
       "file": "VKR_Startap/src/CommonModules/ПроектныйУчет/Module.bsl"
     },
     {
