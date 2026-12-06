@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <mdclass:Configuration xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a21b337b-4152-4e4b-9f4b-94489e118be6">
-  <name>VKR_Startap</name>
+  <name>СевастьяновАА_70201241_ВКРкакСтартап</name>
   <synonym>
     <key>ru</key>
-    <value>VKR startap</value>
+    <value>ВКР как стартап</value>
   </synonym>
   <containedObjects classId="9cd510cd-abfc-11d4-9434-004095e12fc7" objectId="91690640-294e-464b-82ca-e249c0f38026"/>
   <containedObjects classId="9fcd25a0-4822-11d4-9414-008048da11f9" objectId="13605775-8a08-40da-a6ca-2ccbf78c89b4"/>
